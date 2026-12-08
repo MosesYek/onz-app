@@ -109,7 +109,10 @@ section{position:relative}
 .card.dark .inset{background:rgba(255,255,255,.06)}
 .tile{background:var(--ink)}
 @media (prefers-color-scheme: dark){.card.dark{background:#0F1311;border-color:var(--line)}.tile{background:var(--card);border:1px solid var(--line)}}
-.vote{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:18px;font-size:14px;font-weight:700;background:var(--chip);color:var(--text)}
+.vote{display:inline-flex;align-items:center;gap:4px;height:32px;padding:0 9px;border-radius:16px;font-size:13px;font-weight:700;background:var(--chip);color:var(--text);white-space:nowrap;flex-shrink:0}
+.vote-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 10px;padding:10px 10px 10px 14px}
+.vote-row .name{flex:1 0 auto;font-size:15px;font-weight:700;white-space:nowrap}
+.vote-row .btns{display:flex;gap:6px;flex-shrink:0}
 
 /* how it works */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:56px}
@@ -352,11 +355,11 @@ section{position:relative}
 <div class="card s2 reveal">
 <div>
 <p class="tag" style="color: var(--green)">Vote</p>
-<h3 class="h3">Vote, and leave notes for the group.</h3>
+<h3 class="h3">Vote and leave notes.</h3>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
-<div class="inset" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 10px 10px 14px"><span style="font-size: 15px; font-weight: 700">Ramen Sen-no-Kaze</span><span style="display: flex; gap: 6px"><span class="vote" style="background: var(--green); color: #fff">👍 4</span><span class="vote">👎 0</span></span></div>
-<div class="inset" style="display: flex; justify-content: space-between; align-items: center; padding: 10px 10px 10px 14px"><span style="font-size: 15px; font-weight: 700">Nishiki Market</span><span style="display: flex; gap: 6px"><span class="vote">👍 2</span><span class="vote">👎 1</span></span></div>
+<div class="inset vote-row"><span class="name">Ramen Sen</span><span class="btns"><span class="vote" style="background: var(--green); color: #fff">👍 4</span><span class="vote">👎 0</span></span></div>
+<div class="inset vote-row"><span class="name">Nishiki Market</span><span class="btns"><span class="vote">👍 2</span><span class="vote">👎 1</span></span></div>
 </div>
 </div>
 
