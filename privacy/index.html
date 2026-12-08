@@ -19,7 +19,7 @@
 <header><img src="../logo.png" alt=""><a href="../">Onz</a></header>
 
 <h1>Privacy Policy</h1>
-<p class="updated">Effective 26 October 2026</p>
+<p class="updated">Effective 8 December 2026</p>
 
 <section class="summary">
   <h2>The short version</h2>
@@ -27,8 +27,9 @@
     <li>We collect what Onz needs to plan trips with friends: your account, your trips and, when you allow it, your location.</li>
     <li>Your trips are shared only with the people you invite to them.</li>
     <li>Live location is sent only while you choose to share it, goes only to your tripmates and is never stored.</li>
+    <li>Onz AI is off until you turn it on. Only then are your messages and that trip's plan sent to our AI provider to get an answer.</li>
     <li>We don't sell your data, and we don't use it for advertising or tracking across other apps.</li>
-    <li>You can delete your account and data at any time from <b>Account → Delete account</b>.</li>
+    <li>You can delete your account and data at any time from <b>Profile → Delete account</b>.</li>
   </ul>
 </section>
 
@@ -39,7 +40,9 @@
 <h3>Information you give us</h3>
 <ul>
   <li><b>Account:</b> your email address, and your name and profile photo if you add them. If you sign in with Google or Apple, we receive your name and email from that service (Apple may give us a private relay address instead).</li>
-  <li><b>Trip content:</b> trips, days, places, times, notes, links, votes, ratings, bookmarks and trip cover photos you add.</li>
+  <li><b>Trip content:</b> trips, days, places, times, stays (hotels), arrival and flight times you type in, custom events, notes, links, votes, check-ins, ratings, bookmarks, the shared packing list and trip cover photos you add.</li>
+  <li><b>Onz AI messages:</b> what you type to Onz AI inside a trip (see section 3).</li>
+  <li><b>Age:</b> at sign-up you confirm you are 13 or older. Where the law requires it, iOS may tell us your age range (for example "18 or over") through Apple's Declared Age Range feature. We never receive your date of birth.</li>
   <li><b>Reports:</b> details you send when you report a person or content.</li>
   <li><b>Support messages</b> you email to us.</li>
 </ul>
@@ -50,20 +53,38 @@
   <li><b>Purchases:</b> when you buy credits, Apple processes the payment. We receive the transaction details (product, date, transaction ID) to add credits to your account, but never your card details.</li>
   <li><b>Referrals:</b> if you join through a friend's referral, we record who referred you, and your name may be shown to that friend.</li>
   <li><b>Usage and diagnostics:</b> which screens and features are used, crash and error reports, device model and OS version, and app version. This is linked to your account so we can fix problems and improve Onz.</li>
-  <li><b>Notifications:</b> a push notification token if you allow notifications, used for trip reminders and Live Activities.</li>
+  <li><b>Notifications:</b> a push notification token if you allow notifications, used for trip reminders, join requests, new notes in your trips, trip-day Live Activities and, if you opt in, weekly trip ideas.</li>
+  <li><b>Device check:</b> Apple's DeviceCheck lets us mark a device that has already received free sign-up credits, so they can't be claimed again by making new accounts. It stores two bits with Apple and tells us nothing about who you are.</li>
 </ul>
-<p>Onz does not access your contacts, camera roll (except photos you pick or a recap image you choose to save) or microphone.</p>
+<h3>Information that stays on your iPhone</h3>
+<ul>
+  <li>Your saved Onz AI chats, Home Screen and Lock Screen widget data (your next trip and packing list), and app settings are kept on your device and are removed when you delete the app.</li>
+  <li><b>Calendar (write-only, only with your permission):</b> when you choose Add to Calendar, Onz adds your trip's places to your calendar. It can't read your existing events.</li>
+  <li><b>Photos (add-only, only with your permission):</b> used to save a trip recap card when you choose Save Image. Onz can't see your photo library. A profile photo is only uploaded if you pick one.</li>
+  <li>Public holidays are looked up from a list built into the app. Weather comes from Apple Weather using only the destination's location, not yours.</li>
+</ul>
+<p>Onz does not access your contacts, camera or microphone.</p>
 
 <h2>3. How we use it</h2>
 <ul>
   <li>To run Onz: create your account, save and sync trips, let invited friends join and edit them, and show who is viewing.</li>
-  <li>To send trip reminders and show Live Activities on your Lock Screen.</li>
+  <li>To send trip reminders and show Live Activities and widgets on your Lock Screen and Home Screen.</li>
+  <li>To answer you in Onz AI, when you have turned it on.</li>
   <li>To process credit purchases and referral rewards.</li>
   <li>To keep Onz safe: prevent abuse, enforce limits, and review reports.</li>
   <li>To understand usage, fix bugs and improve features.</li>
   <li>To reply when you contact us.</li>
 </ul>
-<p>Our legal bases (where they apply) are providing the service you asked for, our legitimate interest in keeping Onz secure and working well, and your consent for location and notifications, which you can withdraw in iOS Settings at any time.</p>
+<p>Our legal bases (where they apply) are providing the service you asked for, our legitimate interest in keeping Onz secure and working well, and your consent for location, notifications and Onz AI, which you can withdraw at any time.</p>
+
+<h3>Onz AI</h3>
+<p>Onz AI is an optional trip assistant that can suggest places and draft changes to a trip. It may not be available to everyone yet. Before you use it the first time, Onz shows you which AI provider it uses and asks you to turn it on. Nothing is sent until you do.</p>
+<ul>
+  <li><b>What is sent:</b> what you type, and that trip's plan (trip name, country, dates, days, places, times, stays and votes). Your name, email and location are not sent. Please don't type private details.</li>
+  <li><b>Who receives it:</b> our server passes it to our AI provider, currently Google (the Gemini API), whose servers may be outside your country. The app names the provider in use before you turn Onz AI on. The provider may use the data to improve its services, and the app tells you when that is the case.</li>
+  <li><b>What we keep:</b> we don't store your messages or the AI's replies on our servers. We record when you turned Onz AI on and how much of the trip's allowance was used. Your chats are saved only on your iPhone.</li>
+  <li>Suggestions are added to your trip only after you review and confirm them. AI answers can be wrong, so check them before you rely on them.</li>
+</ul>
 
 <h2>4. Who can see your information</h2>
 <ul>
@@ -74,32 +95,35 @@
   <tr><th>Provider</th><th>What for</th></tr>
   <tr><td>Supabase</td><td>Database, sign-in, file storage and server functions that hold your account and trips</td></tr>
   <tr><td>PostHog</td><td>Product analytics and crash/error reports</td></tr>
-  <tr><td>Google</td><td>Google Sign-In (if you use it) and place search (search text and approximate map area)</td></tr>
-  <tr><td>Apple</td><td>Sign in with Apple, maps, in-app purchases, push notifications</td></tr>
+  <tr><td>Google</td><td>Google Sign-In (if you use it), and place search and place details (search text and approximate map area, sent through our server)</td></tr>
+  <tr><td>Apple</td><td>Sign in with Apple, maps and routes, weather (WeatherKit), in-app purchases, push notifications, Live Activities, DeviceCheck and Declared Age Range</td></tr>
+  <tr><td>Google Gemini</td><td>Onz AI answers, only after you turn Onz AI on (see section 3)</td></tr>
+  <tr><td>Wikimedia Commons</td><td>Some place photos are loaded from Wikimedia Commons, which receives your IP address like any website</td></tr>
 </table></div>
 <p>We may also share information if required by law, to protect the safety of users or others, or as part of a sale or transfer of Onz (in which case this policy would continue to apply). We do not sell or rent your personal information.</p>
 
 <h2>5. Where your data is stored</h2>
-<p>Your account and trips are stored by Supabase in Singapore. Analytics and crash reports are processed by PostHog in the United States, and Google and Apple process data in their own data centres around the world. This may mean your data leaves your country; we rely on these providers' security measures and contractual protections for those transfers.</p>
+<p>Your account and trips are stored by Supabase in Singapore. Analytics and crash reports are processed by PostHog in the United States. If you turn on Onz AI, your messages and trip plan are processed by our AI provider (Google), which may be outside your country. Google and Apple process data in their own data centres around the world. This may mean your data leaves your country; we rely on these providers' security measures and contractual protections for those transfers.</p>
 
 <h2>6. How long we keep it</h2>
 <ul>
   <li>Your account and trips are kept while your account is active.</li>
-  <li>When you delete your account, your profile, photos, votes, credits and referral records are deleted. Trips you organized are deleted; places you added to other people's trips may be removed or left without your name.</li>
+  <li>When you delete your account, your profile, photos, votes, credits, referral records and Onz AI consent and usage records are deleted. If you signed in with Apple, we also ask Apple to revoke Onz's access. Trips you organized are deleted; places you added to other people's trips may be removed or left without your name.</li>
   <li>Analytics data is kept for up to 12 months. Purchase records may be kept longer where tax or accounting rules require.</li>
   <li>Backups are overwritten within about 30 days.</li>
 </ul>
 
 <h2>7. Your choices and rights</h2>
 <ul>
-  <li><b>Edit</b> your name and photo in Account.</li>
-  <li><b>Delete</b> your account in the app: <b>Account → Delete account</b>.</li>
-  <li><b>Location, notifications and Live Activities:</b> turn them on or off in iOS Settings → Onz. Location sharing with tripmates can be turned off inside the trip.</li>
+  <li><b>Edit</b> your name and photo in Profile.</li>
+  <li><b>Delete</b> your account in the app: <b>Profile → Delete account</b>.</li>
+  <li><b>Location, notifications, calendar, photos and Live Activities:</b> turn them on or off in iOS Settings → Onz. Location sharing with tripmates can be turned off inside the trip, and each kind of notification can be turned off in Profile.</li>
+  <li><b>Onz AI:</b> stop using it at any time. To withdraw your consent completely, email us and we'll reset it.</li>
   <li><b>Access, correct or get a copy</b> of your data, or object to how we use it, by emailing us. Depending on where you live (for example under Malaysia's PDPA, the EU/UK GDPR or California law) you may have additional rights, including complaining to your local data protection authority. We will reply within 30 days.</li>
 </ul>
 
 <h2>8. Children</h2>
-<p>Onz is not meant for children under 13, and we don't knowingly collect data from them. If you believe a child has created an account, email us and we'll delete it.</p>
+<p>Onz is not meant for children under 13, and we don't knowingly collect data from them. Everyone confirms they are 13 or older when signing up. If you believe a child has created an account, email us and we'll delete it.</p>
 
 <h2>9. Security</h2>
 <p>Data is encrypted in transit, and access to trips is restricted to their members at the database level. No system is perfectly secure, so please use a strong password and tell us if you notice anything suspicious.</p>
